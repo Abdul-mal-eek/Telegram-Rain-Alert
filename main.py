@@ -6,11 +6,12 @@ OMW_Endpoint = "https://api.openweathermap.org/data/2.5/forecast"
 api_key = os.environ.get("API_KEY")
 
 weather_params = {
-    "lat": -3.513800,
-    "lon": 23.605190,
-    "appid": api_key,
+    "lat": -3.5138,
+    "lon": 23.60519,
     "cnt": 4,
+    "appid": api_key
 }
+
 # OLD_BOT_TOKEN = "9257035577:AAE2bH-8-lV39toJ8aXE7OgvUfv_SjbE_Z0"
 BOT_TOKEN = os.environ.get("BOT_TOKEN")
 CHAT_ID = os.environ.get("CHAT_ID")
